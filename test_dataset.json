@@ -1,0 +1,454 @@
+[
+  {
+    "sender": "betty.taylor@gmail.com",
+    "recipients": [
+      "betty.taylor@gmail.com"
+    ],
+    "message": "Hi, this is Betty Taylor. Please check my account.",
+    "expected_account": "f9e18ec8-864d-4296-bfb1-57da97d887dd",
+    "tags": [
+      "account_name"
+    ]
+  },
+  {
+    "sender": "betty.taylor52@aol.com",
+    "recipients": [
+      "betty.taylor52@aol.com"
+    ],
+    "message": "Hi, this is Betty Taylor. Please check my account.",
+    "expected_account": "78964923-2865-4583-8bdf-c895c2948715",
+    "tags": [
+      "account_name"
+    ]
+  },
+  {
+    "sender": "sarah.mills@echoedge.com",
+    "recipients": [
+      "michael.moore@gmail.com"
+    ],
+    "message": "Michael Moore is asking about claim HCA-8350099-01-01.",
+    "expected_account": "235490c8-0b4c-4fe1-9290-cd68e7daed8b",
+    "tags": [
+      "account_name",
+      "claim_number"
+    ]
+  },
+  {
+    "sender": "sarah.anderson@hotmail.com",
+    "recipients": [
+      "sarah.anderson@hotmail.com"
+    ],
+    "message": "Following up regarding claim HCA-1522452-01-01.",
+    "expected_account": "25e72cb9-3609-43bd-842b-ef166c82b3f4",
+    "tags": [
+      "claim_number"
+    ]
+  },
+  {
+    "sender": "sarah.anderson@hotmail.com",
+    "recipients": [
+      "sarah.anderson@hotmail.com"
+    ],
+    "message": "Adjuster Linda Hayes submitted a note on an open claim.",
+    "expected_account": "25e72cb9-3609-43bd-842b-ef166c82b3f4",
+    "tags": [
+      "adjuster"
+    ]
+  },
+  {
+    "sender": "lisa.maldonado@hotmail.com",
+    "recipients": [
+      "lisa.maldonado@hotmail.com"
+    ],
+    "message": "The repair for claim HCA-3182975-01-01 is still pending.",
+    "expected_account": "1f13e2e7-c1f4-4e1b-aaf4-80172296d2fb",
+    "tags": [
+      "claim_number"
+    ]
+  },
+  {
+    "sender": "notifications@echoedge.com",
+    "recipients": [
+      "laura.williams@hotmail.com"
+    ],
+    "message": "Checking status on claim HCA-2950183-01-01. Any updates?",
+    "expected_account": "9f016857-1363-4690-9137-f177d00d5ad1",
+    "tags": [
+      "claim_number"
+    ]
+  },
+  {
+    "sender": "betty.garcia@outlook.com",
+    "recipients": [
+      "betty.garcia@outlook.com"
+    ],
+    "message": "Checking status on claim HCA-3247055-01-01. Any updates?",
+    "expected_account": "238488a5-40b6-4f87-b685-ced09d44b891",
+    "tags": [
+      "claim_number"
+    ]
+  },
+  {
+    "sender": "betty.moore@yahoo.com",
+    "recipients": [
+      "betty.moore@yahoo.com"
+    ],
+    "message": "Claim HCA-8110298-01-01 belongs to Betty Moore. Please review.",
+    "expected_account": "e2331e73-4bcf-4875-b2ec-d65ecc493c0e",
+    "tags": [
+      "account_name",
+      "claim_number"
+    ]
+  },
+  {
+    "sender": "ken.cartwright@echoedge.com",
+    "recipients": [
+      "betty.taylor@aol.com"
+    ],
+    "message": "Checking status on claim HCA-5171761-01-01. Any updates?",
+    "expected_account": "a05ba37a-2fbe-479e-93ca-ba495e2f0e60",
+    "tags": [
+      "claim_number"
+    ]
+  },
+  {
+    "sender": "notifications@echoedge.com",
+    "recipients": [
+      "sam.wilson@gmail.com"
+    ],
+    "message": "Hi, this is Sam Wilson. Please check my account.",
+    "expected_account": "9aeed2a8-d150-4458-82d8-2a15c837cd99",
+    "tags": [
+      "account_name"
+    ]
+  },
+  {
+    "sender": "nancy.wilson@outlook.com",
+    "recipients": [
+      "nancy.wilson@outlook.com"
+    ],
+    "message": "Claim HCA-1770794-01-01 belongs to Nancy Wilson. Please review.",
+    "expected_account": "470c0a57-013b-4e73-b1c9-44f0ec9bdcca",
+    "tags": [
+      "account_name",
+      "claim_number"
+    ]
+  },
+  {
+    "sender": "michael.moore@gmail.com",
+    "recipients": [
+      "michael.moore@gmail.com"
+    ],
+    "message": "Hi, this is Michael Moore. Please check my account.",
+    "expected_account": "235490c8-0b4c-4fe1-9290-cd68e7daed8b",
+    "tags": [
+      "account_name"
+    ]
+  },
+  {
+    "sender": "agent02@echoedge.com",
+    "recipients": [
+      "daniel.garcia@gmail.com"
+    ],
+    "message": "I need the adjuster report for HCA-9106820-01-01 ASAP.",
+    "expected_account": "9fe17872-22e3-40f5-a079-dc548e6a89fa",
+    "tags": [
+      "claim_number"
+    ]
+  },
+  {
+    "sender": "sarah.mills@echoedge.com",
+    "recipients": [
+      "betty.martinez@aol.com"
+    ],
+    "message": "Tom Reed needs to follow up with the customer.",
+    "expected_account": "93edda35-4fcd-44c3-9625-23d2b7d98c20",
+    "tags": [
+      "adjuster"
+    ]
+  },
+  {
+    "sender": "notifications@echoedge.com",
+    "recipients": [
+      "laura.martinez@gmail.com"
+    ],
+    "message": "Laura Martinez is asking about claim HCA-2694522-01-01.",
+    "expected_account": "2d8d770e-7ea6-4c95-91c1-3bcc3cbcf1b1",
+    "tags": [
+      "account_name",
+      "claim_number"
+    ]
+  },
+  {
+    "sender": "agent01@echoedge.com",
+    "recipients": [
+      "sam.johnson82@yahoo.com"
+    ],
+    "message": "Adjuster Linda Hayes submitted a note on an open claim.",
+    "expected_account": "6100052f-ffb5-4961-abf4-8b5514f46400",
+    "tags": [
+      "adjuster"
+    ]
+  },
+  {
+    "sender": "notifications@echoedge.com",
+    "recipients": [
+      "sam.johnson@yahoo.com"
+    ],
+    "message": "John Cooper needs to follow up with the customer.",
+    "expected_account": "ac8a8b5e-7885-43c0-917b-dacf1a9409c5",
+    "tags": [
+      "adjuster"
+    ]
+  },
+  {
+    "sender": "sarah.mills@echoedge.com",
+    "recipients": [
+      "james.martinez@outlook.com"
+    ],
+    "message": "Adjuster Sarah Mills submitted a note on an open claim.",
+    "expected_account": "704154b1-58ce-4628-bf4f-21687dff7c3b",
+    "tags": [
+      "adjuster"
+    ]
+  },
+  {
+    "sender": "agent02@echoedge.com",
+    "recipients": [
+      "michael.moore@yahoo.com"
+    ],
+    "message": "Following up regarding claim HCA-5222820-01-01.",
+    "expected_account": "cd514c8f-896a-427f-a6f9-a0573c3914f3",
+    "tags": [
+      "claim_number"
+    ]
+  },
+  {
+    "sender": "notifications@echoedge.com",
+    "recipients": [
+      "robert.anderson@aol.com"
+    ],
+    "message": "Checking status on claim HCA-6338112-01-01. Any updates?",
+    "expected_account": "ce633f15-ef81-4632-9128-bebca74480b4",
+    "tags": [
+      "claim_number"
+    ]
+  },
+  {
+    "sender": "betty.garcia@aol.com",
+    "recipients": [
+      "betty.garcia@aol.com"
+    ],
+    "message": "Hi, this is Betty Garcia. Please check my account.",
+    "expected_account": "a19e442a-8785-4cee-97e4-714e8ddba1a2",
+    "tags": [
+      "account_name"
+    ]
+  },
+  {
+    "sender": "sarah.anderson@hotmail.com",
+    "recipients": [
+      "sarah.anderson@hotmail.com"
+    ],
+    "message": "Adjuster Linda Hayes submitted a note on an open claim.",
+    "expected_account": "25e72cb9-3609-43bd-842b-ef166c82b3f4",
+    "tags": [
+      "adjuster"
+    ]
+  },
+  {
+    "sender": "james.wilson@gmail.com",
+    "recipients": [
+      "james.wilson@gmail.com"
+    ],
+    "message": "Claim HCA-7417985-01-01 belongs to James Wilson. Please review.",
+    "expected_account": "9b94a6e2-a972-4bf0-b519-9200bed804c6",
+    "tags": [
+      "account_name",
+      "claim_number"
+    ]
+  },
+  {
+    "sender": "nancy.martinez@gmail.com",
+    "recipients": [
+      "nancy.martinez@gmail.com"
+    ],
+    "message": "Nancy Martinez called in \u2014 needs status update on their claim.",
+    "expected_account": "bd63b5c8-f9ff-4bf8-9aec-3b9beeb3b641",
+    "tags": [
+      "account_name"
+    ]
+  },
+  {
+    "sender": "sarah.mills@echoedge.com",
+    "recipients": [
+      "chris.wilson@yahoo.com"
+    ],
+    "message": "Checking status on claim HCA-3066235-01-01. Any updates?",
+    "expected_account": "dabb2a6c-13e5-4e14-a4bc-54c96827db3e",
+    "tags": [
+      "claim_number"
+    ]
+  },
+  {
+    "sender": "notifications@echoedge.com",
+    "recipients": [
+      "laura.martinez@gmail.com"
+    ],
+    "message": "Laura Martinez called in \u2014 needs status update on their claim.",
+    "expected_account": "2d8d770e-7ea6-4c95-91c1-3bcc3cbcf1b1",
+    "tags": [
+      "account_name"
+    ]
+  },
+  {
+    "sender": "agent03@echoedge.com",
+    "recipients": [
+      "jessica.garcia@outlook.com"
+    ],
+    "message": "Adjuster Linda Hayes submitted a note on an open claim.",
+    "expected_account": "b58f08cf-c27d-47d0-90fe-bb9b42a1fa83",
+    "tags": [
+      "adjuster"
+    ]
+  },
+  {
+    "sender": "notifications@echoedge.com",
+    "recipients": [
+      "john.martinez@aol.com"
+    ],
+    "message": "Hi, this is John Martinez. Please check my account.",
+    "expected_account": "e8bef76e-f66a-4110-bbef-e75992c83c8c",
+    "tags": [
+      "account_name"
+    ]
+  },
+  {
+    "sender": "ken.cartwright@echoedge.com",
+    "recipients": [
+      "david.jones97@yahoo.com"
+    ],
+    "message": "I need the adjuster report for HCA-4543184-01-01 ASAP.",
+    "expected_account": "4af406bf-bb61-4fbb-bfa0-973a58e61c04",
+    "tags": [
+      "claim_number"
+    ]
+  },
+  {
+    "sender": "agent03@echoedge.com",
+    "recipients": [
+      "lisa.martinez@aol.com"
+    ],
+    "message": "Adjuster Sarah Mills submitted a note on an open claim.",
+    "expected_account": "fa5e8543-0833-445e-be3f-6d56f0fe6609",
+    "tags": [
+      "adjuster"
+    ]
+  },
+  {
+    "sender": "nancy.maldonado@yahoo.com",
+    "recipients": [
+      "nancy.maldonado@yahoo.com"
+    ],
+    "message": "Following up regarding claim HCA-4188068-01-01.",
+    "expected_account": "7185032d-f3b7-439d-a5d1-5971c59aa4b6",
+    "tags": [
+      "claim_number"
+    ]
+  },
+  {
+    "sender": "sam.williams@gmail.com",
+    "recipients": [
+      "sam.williams@gmail.com"
+    ],
+    "message": "I need the adjuster report for HCA-8944327-01-01 ASAP.",
+    "expected_account": "88aee300-3fcb-46c4-a54f-7344706ce9c5",
+    "tags": [
+      "claim_number"
+    ]
+  },
+  {
+    "sender": "notifications@echoedge.com",
+    "recipients": [
+      "james.brown@hotmail.com"
+    ],
+    "message": "Hi, this is James Brown. Please check my account.",
+    "expected_account": "908ead6d-bc02-4453-bf7e-053bb05687ba",
+    "tags": [
+      "account_name"
+    ]
+  },
+  {
+    "sender": "sam.johnson@yahoo.com",
+    "recipients": [
+      "sam.johnson@yahoo.com"
+    ],
+    "message": "Sam Johnson is asking about claim HCA-3644347-01-01.",
+    "expected_account": "ac8a8b5e-7885-43c0-917b-dacf1a9409c5",
+    "tags": [
+      "account_name",
+      "claim_number"
+    ]
+  },
+  {
+    "sender": "john.smith@gmail.com",
+    "recipients": [
+      "sarah.mills@echoedge.com"
+    ],
+    "message": "John Smith is calling about claim HCA-2681144-01-01.",
+    "expected_account": "da4a4297-8aba-45f1-94dc-d87128acdaa8",
+    "tags": [
+      "duplicate_name",
+      "claim_number"
+    ]
+  },
+  {
+    "sender": "john.smith91@gmail.com",
+    "recipients": [
+      "ken.cartwright@echoedge.com"
+    ],
+    "message": "John Smith again \u2014 this time about claim HCA-4824490-01-01.",
+    "expected_account": "33c0dad0-88c6-43f4-9111-0d38dea5b588",
+    "tags": [
+      "duplicate_name",
+      "claim_number"
+    ]
+  },
+  {
+    "sender": "agent02@echoedge.com",
+    "recipients": [
+      "david.jones97@yahoo.com"
+    ],
+    "message": "Second claim for David Jones: HCA-7379599-01-01.",
+    "expected_account": "4af406bf-bb61-4fbb-bfa0-973a58e61c04",
+    "tags": [
+      "multi_case",
+      "claim_number"
+    ]
+  },
+  {
+    "sender": "chris.garcia@yahoo.com",
+    "recipients": [
+      "abinders@echoedge.com"
+    ],
+    "message": "Business claim HCA-2194801-01-01 for Garcia Holdings LLC.",
+    "expected_account": "fb7cc05d-73b8-4125-ae89-97847a8a714f",
+    "tags": [
+      "business_account",
+      "claim_number",
+      "account_name"
+    ]
+  },
+  {
+    "sender": "ken.cartwright@echoedge.com",
+    "recipients": [
+      "sarah.mills@echoedge.com"
+    ],
+    "message": "Ken Cartwright flagged something. Not sure which account.",
+    "expected_account": "57ef6239-a900-4753-82eb-3088bbe9049a",
+    "tags": [
+      "adversarial",
+      "no_account_info"
+    ]
+  }
+]

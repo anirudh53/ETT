@@ -1,0 +1,291 @@
+{
+  "account_name": "Robert Maldonado",
+  "status": "Active",
+  "birthday": "1994-07-09",
+  "age": 30,
+  "number_of_policies": 5,
+  "SF18_ID": "e50a20f4-a7ea-4e69-aa22-a7a7b3922bf4",
+  "customer_service_id": "97123d0e-01b0-43de-8c17-b60f5f34bda4",
+  "customer_BU": "Both",
+  "risk_recommendation": true,
+  "account_record_type": "Person Account",
+  "marketing_segment": "",
+  "phone": "942-999-7493",
+  "email": "robert.maldonado@gmail.com",
+  "account_owner": "parkerelijah",
+  "echoedge_customer_id": "f93a0a87-4277-4f4e-a3ad-3c71b976de84",
+  "billing_address": {
+    "street": "037 Hart Vista",
+    "address_2": "",
+    "city": "Velasquezville",
+    "state": "Kentucky",
+    "zip": "18691",
+    "country": "United States"
+  },
+  "cases": [
+    {
+      "case_id": "61369235",
+      "case_owner_alias": "anthony59",
+      "subject": "RE: Critical notice regarding your Coleman Group devices",
+      "case_record_type": "B2X Support",
+      "date_opened": "2024-03-29 21:46:39",
+      "status": "Closed",
+      "owner": "anthony59",
+      "claim": {
+        "case_number": "00439985",
+        "claim_number": "HCA-1808747-01-01",
+        "date_of_loss": "10/25/2021",
+        "claim_URL": "https://example.com/claim",
+        "claim_id": "123e4567-e89b-12d3-a456-426614174000",
+        "claim_adjuster": "Ken Cartwright",
+        "claim_adjuster_supervisor": "Ken Cartwright",
+        "adjuster_manager": "Ken Cartwright",
+        "second_adjuster": "",
+        "second_adjuster_supervisor": "",
+        "second_adjuster_type": "",
+        "claims_concierge": "Ann Binders",
+        "claim_vendor": "Tone",
+        "producer": "",
+        "producer_email": "",
+        "producer_phone": "",
+        "organization": "",
+        "claim_vendor_exist": true,
+        "policy_notes_URL": "https://example.com/policy_notes",
+        "ignore_dupe": false,
+        "claim_agreement": "Agree",
+        "claims_statement": "The statement will serve to acknowledge receipt of your claim and to confirm that an investigation into coverage and the facts regarding this loss will begin in earnest. This acknowledgement is not a confirmation of coverage or an agreement to pay for damages. Do you declare under penalty of perjury that all of the information you have provided is true and correct",
+        "FNOL": {
+          "fnol_id": "FNOL123456",
+          "date_of_loss": "10/25/2021",
+          "time_of_loss": "",
+          "Damage_level": "Medium",
+          "Peril": "Wind",
+          "home_habitable": true,
+          "have_a_contractor": true,
+          "loss_description": "Heavy wind and rainstorm took place in the area causing the damage",
+          "Damage_description": "Tripped Solar array and Tiles on the roof were broken",
+          "wind_hail_deductible": "$2,500.00",
+          "Datetime_opened": "10/25/2021, 10:06 PM",
+          "mitigation_needed": true
+        },
+        "claim_case_details": {
+          "case_id": "01374729",
+          "case_origin": "phone",
+          "description": "",
+          "status": "Closed",
+          "subject": "",
+          "contact_name": "",
+          "priority": "Medium",
+          "web_email": "",
+          "CATCode": ""
+        },
+        "claim_liability_details": {
+          "claim_id": "CL123456789",
+          "claim_summary_of_loss": "Summary of the incident involving the claimant",
+          "claimant_name": "John Doe",
+          "claimant_phone": "123-456-7890",
+          "attorney_name": "Jane Smith",
+          "attorney_phone": "098-765-4321",
+          "attorney_email": "jane.smith@example.com"
+        },
+        "email_updates": [
+          {
+            "update_id": "00439985000",
+            "owner": "ann.binders",
+            "date": "2024-04-12 08:30:00",
+            "text": "RE: EchoEdge 00439985\nHello there. I am following up to see if you have any pending questions regarding your claim that I can assist with, if so please feel free to reach me by phone or email.\nThank you!\nEchoEdge Claims Concierge\nAnn Binders\nabinders@echoedge.com\n855-999-9746 x7058"
+          }
+        ],
+        "text_posts_updates": [
+          {
+            "update_id": "00439985001",
+            "owner": "claims_team",
+            "date": "2024-04-13 09:00:00",
+            "text": "Initial File Review\nNamed of Insured: Moshe Peterson, Moshe Nicky Peterson\nEchoEdge Insurance Services\nPO Box 909 Austin, TX 78767\n855-999-9746 ext 7058 (o)"
+          }
+        ],
+        "status_changes": [
+          {
+            "update_id": "00439985002",
+            "owner": "claims_manager",
+            "date": "2024-04-14 10:00:00",
+            "text": "Case closed, Case updated (status: settlement to Closed, comment)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "7219495",
+      "case_owner_alias": "guzmandavid",
+      "subject": "RE: Critical notice regarding your Terry LLC devices",
+      "case_record_type": "Claim",
+      "date_opened": "2024-03-17 10:36:54",
+      "status": "Closed",
+      "owner": "guzmandavid",
+      "claim": {
+        "case_number": "00439985",
+        "claim_number": "HCA-1808747-01-01",
+        "date_of_loss": "10/25/2021",
+        "claim_URL": "https://example.com/claim",
+        "claim_id": "123e4567-e89b-12d3-a456-426614174000",
+        "claim_adjuster": "Ken Cartwright",
+        "claim_adjuster_supervisor": "Ken Cartwright",
+        "adjuster_manager": "Ken Cartwright",
+        "second_adjuster": "",
+        "second_adjuster_supervisor": "",
+        "second_adjuster_type": "",
+        "claims_concierge": "Ann Binders",
+        "claim_vendor": "Tone",
+        "producer": "",
+        "producer_email": "",
+        "producer_phone": "",
+        "organization": "",
+        "claim_vendor_exist": true,
+        "policy_notes_URL": "https://example.com/policy_notes",
+        "ignore_dupe": false,
+        "claim_agreement": "Agree",
+        "claims_statement": "The statement will serve to acknowledge receipt of your claim and to confirm that an investigation into coverage and the facts regarding this loss will begin in earnest. This acknowledgement is not a confirmation of coverage or an agreement to pay for damages. Do you declare under penalty of perjury that all of the information you have provided is true and correct",
+        "FNOL": {
+          "fnol_id": "FNOL123456",
+          "date_of_loss": "10/25/2021",
+          "time_of_loss": "",
+          "Damage_level": "Medium",
+          "Peril": "Wind",
+          "home_habitable": true,
+          "have_a_contractor": true,
+          "loss_description": "Heavy wind and rainstorm took place in the area causing the damage",
+          "Damage_description": "Tripped Solar array and Tiles on the roof were broken",
+          "wind_hail_deductible": "$2,500.00",
+          "Datetime_opened": "10/25/2021, 10:06 PM",
+          "mitigation_needed": true
+        },
+        "claim_case_details": {
+          "case_id": "01374729",
+          "case_origin": "phone",
+          "description": "",
+          "status": "Closed",
+          "subject": "",
+          "contact_name": "",
+          "priority": "Medium",
+          "web_email": "",
+          "CATCode": ""
+        },
+        "claim_liability_details": {
+          "claim_id": "CL123456789",
+          "claim_summary_of_loss": "Summary of the incident involving the claimant",
+          "claimant_name": "John Doe",
+          "claimant_phone": "123-456-7890",
+          "attorney_name": "Jane Smith",
+          "attorney_phone": "098-765-4321",
+          "attorney_email": "jane.smith@example.com"
+        },
+        "email_updates": [
+          {
+            "update_id": "643692350162",
+            "owner": "ann.binders",
+            "date": "2024-04-12 08:30:00",
+            "text": "RE: EchoEdge 00439985\nHello there. I am following up to see if you have any pending questions regarding your claim that I can assist with, if so please feel free to reach me by phone or email.\nThank you!\nEchoEdge Claims Concierge\nAnn Binders\nabinders@echoedge.com\n855-999-9746 x7058"
+          }
+        ],
+        "text_posts_updates": [
+          {
+            "update_id": "643692350163",
+            "owner": "claims_team",
+            "date": "2024-04-13 09:00:00",
+            "text": "Initial File Review\nNamed of Insured: Moshe Peterson, Moshe Nicky Peterson\nEchoEdge Insurance Services\nPO Box 909 Austin, TX 78767\n855-999-9746 ext 7058 (o)"
+          }
+        ],
+        "status_changes": [
+          {
+            "update_id": "643692350164",
+            "owner": "claims_manager",
+            "date": "2024-04-14 10:00:00",
+            "text": "Case closed, Case updated (status: settlement to Closed, comment)"
+          }
+        ]
+      }
+    }
+  ],
+  "policies": [
+    {
+      "policy_id": "0b8cf54a-af10-4a52-a2dc-1008df3a71b3",
+      "policy_type": "Home",
+      "total": "$820",
+      "effective_date": "2024-01-19",
+      "expiration_date": "2024-01-03",
+      "loan_number": "762541022",
+      "address": {
+        "street": "30400 Wilson Parkway",
+        "address_2": "Apt. 256",
+        "city": "Robertfurt",
+        "zip": "21599",
+        "state": "North Dakota",
+        "country": "United States"
+      },
+      "last_payment_result": "processed",
+      "policy_bound_date": "2024-04-19",
+      "SFDC_claim": "4b90ee96-c8d8-4800-88a1-ac5d6c81eaff",
+      "is_duplicate": false,
+      "unique_checker": "ea51a174-a40d-4dee-bfaa-b95743a32365",
+      "client_contact_phone": "411.059.3026",
+      "pending_charges_amount": 235.14203300318047,
+      "cancellation_reason": "",
+      "name_insured": {
+        "first_name": "Jennifer",
+        "last_name": "Harrington",
+        "dob": "1994-01-01"
+      },
+      "second_insured": {
+        "first_name": "Rebecca",
+        "last_name": "Henry",
+        "dob": "1992-12-24"
+      },
+      "status": "Active",
+      "underwriting_status": "Pending Active",
+      "overdue_policy_flag": true,
+      "variable_risk_score": 0,
+      "gross_written_premium": "$1465",
+      "link": "https://sullivan.com/"
+    },
+    {
+      "policy_id": "c0896116-d0d5-4527-8998-1193b87c64b1",
+      "policy_type": "DP3",
+      "total": "$911",
+      "effective_date": "2024-03-14",
+      "expiration_date": "2024-02-21",
+      "loan_number": "571276224",
+      "address": {
+        "street": "55413 Morris Vista",
+        "address_2": "Apt. 537",
+        "city": "Oconnormouth",
+        "zip": "42643",
+        "state": "Illinois",
+        "country": "United States"
+      },
+      "last_payment_result": "processed",
+      "policy_bound_date": "2024-02-09",
+      "SFDC_claim": "0aed8199-5972-4a6d-a8af-44f115daebce",
+      "is_duplicate": false,
+      "unique_checker": "3e87798c-7e14-4515-a8c4-0069cefec78f",
+      "client_contact_phone": "(994)048-7189x39844",
+      "pending_charges_amount": 303.6486848031066,
+      "cancellation_reason": "",
+      "name_insured": {
+        "first_name": "Becky",
+        "last_name": "Howard",
+        "dob": "1994-03-08"
+      },
+      "second_insured": {
+        "first_name": "Michele",
+        "last_name": "Campbell",
+        "dob": "1975-08-08"
+      },
+      "status": "Active",
+      "underwriting_status": "Pending Active",
+      "overdue_policy_flag": true,
+      "variable_risk_score": 0,
+      "gross_written_premium": "$1284",
+      "link": "http://www.lewis.info/"
+    }
+  ]
+}

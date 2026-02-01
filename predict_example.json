@@ -1,0 +1,14 @@
+[
+  {
+  "message": {
+    "update_id": "643692350163",
+    "owner": "claims_team",
+    "date": "2024-04-13 09:00:00",
+    "text": "Initial File Review\nNamed of Insured: Moshe Peterson, Moshe Nicky Peterson\nEchoEdge Insurance Services\nPO Box 909 Austin, TX 78767\n855-999-9746 ext 7058 (o)"
+  },
+  "type": "TextPostUpdates",
+  "expected_account": "e50a20f4-a7ea-4e69-aa22-a7a7b3922bf4",
+  "sender": "abinders@echoedge.com",
+  "recipients": ["robert.maldonado@gmail.com"]
+ }
+]
